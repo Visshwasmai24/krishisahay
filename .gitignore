@@ -1,0 +1,22 @@
+﻿# Python virtual env
+venv/
+ai-service/venv/
+
+# Dataset
+ai-service/dataset/
+
+# Model files
+*.h5
+*.keras
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Build
+dist/
+build/
